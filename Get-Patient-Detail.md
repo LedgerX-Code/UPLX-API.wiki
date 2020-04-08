@@ -1,12 +1,25 @@
-## HTTP Request:
+## HTTP Request
 ```
-Parameter1: Patient's IC or passport
-Parameter2: Patient's date of birth
+HTTP Request: http://demoapi.uplx.io/api/patient/details?icPassport=Param1&dob=Param2
 
-http://demoapi.uplx.io/api/patient/details?icPassport=Parameter1&dob=Parameter2
+PARAMS
+Param1: icPassport (Patient's IC or passport)
+Param2: dob (Patient's date of birth)
 
 Example: 
 http://demoapi.uplx.io/api/patient/details?icPassport=B123443222&dob=1585032745
+```
+
+## Headers
+```
+Authorization: Bearer Token
+```
+
+## Body
+```
+Formdata
+sss=sss
+sss=sss
 ```
 
 
