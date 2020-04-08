@@ -10,14 +10,13 @@ Example:
 http://demoapi.uplx.io/api/patient/details?icPassport=B123443222&dob=1585032745
 ```
 
-## Headers
+## Headers - Authorization
 ```
-Authorization: Bearer Token
+Bearer Token
 ```
 
-## Body
+## Body - Formdata
 ```
-Formdata
 sss=sss
 sss=sss
 ```
