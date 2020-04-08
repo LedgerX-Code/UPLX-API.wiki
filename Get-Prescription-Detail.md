@@ -8,7 +8,7 @@ Param1: icPassport (Patient's IC or passport)
 Param2: dob (Patient's date of birth)
 
 Example: 
-https://localhost:44322/api/prescription/details?icPassport=B123443222&dob=1585032745
+https://demoapi.uplx.io/api/prescription/details?icPassport=B123443222&dob=1585032745
 ```
 
 ## Headers - Authorization
