@@ -1,6 +1,7 @@
 ## HTTP Request
 ```
-HTTP Request: https://demoapi.uplx.io/api/prescription/details?icPassport=Param1&dob=Param2
+HTTP Request: 
+https://demoapi.uplx.io/api/prescription/details?icPassport=Param1&dob=Param2
 
 
 PARAMS
