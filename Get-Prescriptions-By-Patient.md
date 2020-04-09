@@ -21,3 +21,78 @@ Value: Bearer {your_api_token}
 Example:
 Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ```
+
+## Body
+```
+[
+    {
+        "consultationId": "11111",
+        "patientId": null,
+        "procedureId": "string",
+        "visitCode": "string",
+        "doctorLicenseNo": "string",
+        "description": "string",
+        "medicines": [
+            {
+                "drugName": "xxx",
+                "drugType": "xxxxxx",
+                "dose": "1",
+                "route": "sssss",
+                "quantity": 100,
+                "frequency": "1",
+                "validityOfDrug": 1,
+                "startedDate": 1585032745,
+                "endedDate": 158503274512
+            }
+        ],
+        "id": "1_11111",
+        "facility": null
+    },
+    {
+        "consultationId": "11111",
+        "patientId": null,
+        "procedureId": "string",
+        "visitCode": "string",
+        "doctorLicenseNo": "string",
+        "description": "string",
+        "medicines": [
+            {
+                "drugName": "xxx",
+                "drugType": "xxxxxx",
+                "dose": "1",
+                "route": "sssss",
+                "quantity": 100,
+                "frequency": "1",
+                "validityOfDrug": 1,
+                "startedDate": 1585032745,
+                "endedDate": 158503274512
+            }
+        ],
+        "id": "2_11111",
+        "facility": null
+    },
+    {
+        "consultationId": "11111",
+        "patientId": null,
+        "procedureId": "string",
+        "visitCode": "string",
+        "doctorLicenseNo": "string",
+        "description": "string",
+        "medicines": [
+            {
+                "drugName": "xxx",
+                "drugType": "xxxxxx",
+                "dose": "1",
+                "route": "sssss",
+                "quantity": 100,
+                "frequency": "1",
+                "validityOfDrug": 1,
+                "startedDate": 1585032745,
+                "endedDate": 158503274512
+            }
+        ],
+        "id": "2_11111",
+        "facility": null
+    }
+]
+```
