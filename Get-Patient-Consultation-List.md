@@ -24,6 +24,6 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 
 ## Attributes
 * patientId ```String``` - Patient unique identifier.
-* bloodCode```String``` - Patient blood code.
+* bloodCode ```String``` - Patient blood code.
 
 
