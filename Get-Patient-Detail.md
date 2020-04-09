@@ -1,6 +1,7 @@
 ## HTTP Request
 ```
-HTTP Request: http://demoapi.uplx.io/api/patient/details?icPassport=Param1&dob=Param2
+HTTP Request: 
+http://demoapi.uplx.io/api/patient/details?icPassport=Param1&dob=Param2
 
 PARAMS
 Param1: icPassport (Patient's IC or passport)
@@ -12,13 +13,14 @@ http://demoapi.uplx.io/api/patient/details?icPassport=B123443222&dob=1585032745
 
 ## Headers - Authorization
 ```
-Bearer Token
+  Key: Authorization
+Value: Bearer {your_api_token}
+
+*Change "{your_api_token}" with your api token
+
+Example:
+Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ```
 
-## Body - Formdata
-```
-sss=sss
-sss=sss
-```
 
 
