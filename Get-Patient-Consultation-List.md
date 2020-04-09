@@ -33,6 +33,9 @@ Patient attributes consist of 4 sub-class; constant, variables, location & socia
 * genderOfOrigin ```String``` - Patient's gender of origin.
 * createdDate ```Long``` - Date & time patient data is created.
 
-
+**Variables**
+* gender ```String``` - Patient's current changed gender.
+* healthCard ```String``` - Patient's health card.
+* dietaryRestrictions ```String``` - Patient's dietary restrictions.
 
 
