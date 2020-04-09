@@ -13,8 +13,8 @@ http://demoapi.uplx.io/api/consultation/details?icPassport=B123443222&dob=158503
 
 ## Headers - Authorization
 ```
-Bearer {your_api_token}
-
+Key: Authorization
+Value: Bearer {your_api_token}
 *Change "{your_api_token}" with your api token
 
 Example:
