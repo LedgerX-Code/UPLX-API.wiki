@@ -23,45 +23,6 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ```
 
 ## Body - Raw
-```
-[
-    {
-        "consultation": {
-            "category": "string111",
-            "consOutcome": "string11",
-            "consultedDate": 0,
-            "departments": [],
-            "doctorLicenseNo": "string111",
-            "fee": 111,
-            "orgCountry": "strin111g",
-            "orgLicenseNo": "string11",
-            "remarks": "string11",
-            "visitCode": "string11",
-            "visitType": "string11",
-            "id": "11111",
-            "facility": null
-        },
-        "type": "Consult"
-    },
-    {
-        "consultation": {
-            "category": "string111",
-            "consOutcome": "string11",
-            "consultedDate": 0,
-            "departments": [],
-            "doctorLicenseNo": "string111",
-            "fee": 111,
-            "orgCountry": "strin111g",
-            "orgLicenseNo": "string11",
-            "remarks": "string11",
-            "visitCode": "string11",
-            "visitType": "string11",
-            "id": "11111",
-            "facility": null
-        },
-        "type": "Consult"
-    }
-]
-```
+* patientId ```String``` - Patient unique identifier.
 
 
