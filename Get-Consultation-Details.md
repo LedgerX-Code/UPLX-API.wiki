@@ -15,7 +15,10 @@ http://demoapi.uplx.io/api/consultation/details?icPassport=B123443222&dob=158503
 ```
 Bearer {your_api_token}
 
-Change "{your_api_token}" with your api token
+*Change "{your_api_token}" with your api token
+
+Example:
+Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ```
 
 ## Body - Raw
