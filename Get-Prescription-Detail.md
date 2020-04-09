@@ -3,7 +3,6 @@
 HTTP Request: 
 https://demoapi.uplx.io/api/prescription/details?icPassport=Param1&dob=Param2
 
-
 PARAMS
 Param1: icPassport (Patient's IC or passport)
 Param2: dob (Patient's date of birth)
