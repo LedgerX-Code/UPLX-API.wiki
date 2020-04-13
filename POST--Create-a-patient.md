@@ -1,8 +1,7 @@
 ## HTTP Request
 ```
 HTTP Request: 
-http://demoapi.uplx.io/api/issue/create
-
+http://demoapi.uplx.io/api/consultation/create
 ```
 
 ## Headers - Authorization
@@ -19,55 +18,21 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ## Body - JSON
 ```
 {
-  "patient": {
-    "$class": "org.acme.pii.Patient",
-    "bloodCode": "string",
-    "bodyType": "string",
-    "geneticSyndromes": "string",
-    "allergies": "string",
-    "genderOfOrigin": "string",
-    "createdDate": 0,
-    "authorized": [],
-    "variables": {
-      "gender": "string",
-      "healthCard": "string",
-      "dietaryRestrictions": "string",
-      "smokingFrequency": "string",
-      "alcoholConsumption": {
-        "unit": "string",
-        "value": 0
-      },
-      "weeklyFitnessHours": 0,
-      "createdDate": 0
-    },
-    "location": {
-      "$class": "org.acme.pii.PatientLocation",
-      "postCode": "string",
-      "district": "string",
-      "state": "string",
-      "nationality": "string",
-      "birthPlace": "string",
-      "accessibilityToHospital": "string",
-      "createdDate": 0
-    },
-    "social": {
-      "$class": "org.acme.pii.PatientSocial",
-      "socialId": "string",
-      "maritalStatus": "string",
-      "dependency": "string",
-      "ethnicity": "string",
-      "incomeStatus": "string",
-      "income": 0,
-      "insuranceType": "string",
-      "religon": "string",
-      "employmentStatus": "string",
-      "criminalBackground": "string",
-      "geneticHistory": "string",
-      "languageSpoken": "string",
-      "createdDate": 0
-    }
+  "consultation": {
+    "doctorLicenseNo": "string111",
+    "orgLicenseNo": "string11",
+    "orgCountry": "strin111g",
+    "consultedDate": 0,
+    "category": "string111",
+    "departments": [],
+    "visitCode": "string11",
+    "visitType": "string11",
+    "remarks": "string11",
+    "consOutcome": "string11",
+    "fee": 111,
+    "id": "11111"
   },
-  "ICPassport": "B12344",
+   "ICPassport": "B123443222",
   "dateOfBirth": 1585032745
 }
 ```
