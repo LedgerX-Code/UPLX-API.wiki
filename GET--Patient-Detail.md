@@ -85,8 +85,25 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 
 ## Attributes
 **Patient Object**
-| Command | Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| Attribute | Type | Description |
+| --- | --- | --- |
+| patientId | String | dsds |
+| bloodCode | String | dsa |
+| bodyType | String | dsa |
+| allergies | String | dsa |
+| genderOfOrigin | String | dsa |
+| createdDate | String | dsa |
+| authorized | String | dsa |
+| variables | String | dsa |
+| gender | String | dsa |
+| healthCard | String | dsa |
+| dietaryRestrictions | String | dsa |
+| smokingFrequency | String | dsa |
+| alcoholConsumption | String | dsa |
+| unit | String | dsa |
+| value | String | dsa |
+| value | String | dsa |
+| value | String | dsa |
+
+
 
