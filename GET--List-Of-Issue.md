@@ -296,8 +296,8 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 
 ## Attributes - List Of Issue
 **Issue Object**
-| Attribute | Type | Description | Co-exist |
-| --- | --- | --- | --- |
+| Attribute | Type | Description |
+| --- | --- | --- |
 | ```beginDate``` | Long | Timestamp of Issue Begin Date **(Unix Epoch time format)** | Yes |
 | ```consultationId``` | String | HIS/EMR system generated consultation Id | No |
 | ```endDate``` | Long | Timestamp of Issue End Date **(Unix Epoch time format)** | Yes |
