@@ -87,21 +87,53 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 **Patient Detail Object**
 | Attribute | Type | Description | Co-exist |
 | --- | --- | --- | --- |
-| patient | Hash of Patient Object | Hash describes the patient information. | Yes |
-| patientId | String or Null | Patient detail identity | Yes |
-| bloodCode | String | Blood Code of Patient | No |
-| bodyType | String | Blood type of the patient. Example: Mesomorph/endomorph/ectomorph | No |
-| allergies | String | Allergic reaction to food/medicines | No |
-| genderOfOrigin | String | Gender at time of patient registration | Yes |
-| createdDate | Long | Timestamp of created date | Yes |
-| authorized | Array | Array of authorized information | No |
-| variables | Hash of Variables Object | Hash describes the patient's variables information. | Yes |
-| location | Hash of Location Object| Hash describes the patient's location information. | Yes |
-| social | Hash of Social Object| Hash describes the patient's social information. | Yes |
-| dateOfDeath | Long | Timestamp of patient death date | No |
-| reasonOfDeath | String | Cause of death | No  |
-| type | String | The type of the response return. Example: CreatePatient | No |
+| ```patient``` | Hash of Patient Object | Hash describes the patient information. | Yes |
+| ```patientId``` | String or Null | Blockchain hashed patient identity | Yes |
+| ```bloodCode``` | String | Blood Code of Patient | No |
+| ```bodyType``` | String | Blood type of the patient. Example: Mesomorph/endomorph/ectomorph | No |
+| ```allergies``` | String | Allergic reaction to food/medicines | No |
+| ```genderOfOrigin``` | String | Gender at time of patient registration | Yes |
+| ```createdDate``` | Long | Timestamp of created date **(Unix Epoch time format)** | Yes |
+| ```authorized``` | Array | Array of authorized information | No |
+| ```variables``` | Hash of Variables Object | Hash describes the patient's variables information. | Yes |
+| ```location``` | Hash of Location Object| Hash describes the patient's location information. | Yes |
+| ```social``` | Hash of Social Object| Hash describes the patient's social information. | Yes |
+| ```dateOfDeath``` | Long | Timestamp of patient death date **(Unix Epoch time format)** | No |
+| ```reasonOfDeath``` | String | Cause of death | No  |
+| ```type``` | String | The type of the response return. Example: CreatePatient | No |
 
+**Variables Object**
+| Attribute | Type | Description | Co-exist |
+| --- | --- | --- | --- |
+| ```gender``` | String | Override if gender has changed | Yes |
+| ```healthCard``` | String | Health card id/number | No |
+| ```dietaryRestrictions``` | String | Food that patient avoids | No |
+| ```smokingFrequency``` | String | Cigarette sticks per week | No |
+| ```alcoholConsumption``` | Hash of Alcohol Consumption Object | Hash describes the alcohol consumption information. | No |
+| ```unit``` | String | An attribute of Alcohol Consumption Object. Unit of alcohol consumed per week. Example: ml | No |
+| ```value``` | String | An attribute of Alcohol Consumption Object. Amount of alcohol consumed per week| No |
+| ```weeklyFitnessHours``` | Double | Blood Code of Patient | No |
+| ```createdDate``` | Long | Timestamp of patient death date **(Unix Epoch time format)** | Yes |
+| ```patientId``` | String or Null | Blockchain hashed patient identity  | Yes |
 
+**Location Object**
+| Attribute | Type | Description | Co-exist |
+| --- | --- | --- | --- |
+| ```postCode``` | String | Postal Code of patient at point of registration | Yes |
+| ```district``` | String | District of patient at point of registration | No |
+| ```nationality``` | String | Nationality at point of registration | No |
+| ```birthPlace``` | String | Birth Placeat point of registration| No |
+| ```accessibilityToHospital``` | String | Travel vehicle used for patient to access the hospital | No |
+| ```createdDate``` | Long | Timestamp of patient death date **(Unix Epoch time format)** | Yes |
+| ```patientId``` | String or Null | Blockchain hashed patient identity  | Yes |
 
-
+**Social Object**
+| Attribute | Type | Description | Co-exist |
+| --- | --- | --- | --- |
+| ```socialId``` | String | Postal Code of patient at point of registration | Yes |
+| ```maritalStatus``` | String | District of patient at point of registration | No |
+| ```maritalStatus``` | String | District of patient at point of registration | No |
+| ```maritalStatus``` | String | District of patient at point of registration | No |
+| ```maritalStatus``` | String | District of patient at point of registration | No |
+| ```maritalStatus``` | String | District of patient at point of registration | No |
+| ```maritalStatus``` | String | District of patient at point of registration | No |
