@@ -91,14 +91,14 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | bloodCode | String | Blood Code of Patient | No |
 | bodyType | String | Blood type of the patient. Example: Mesomorph/endomorph/ectomorph | No |
 | allergies | String | Allergic reaction to food/medicines | No |
-| genderOfOrigin | String | dsa | Yes |
+| genderOfOrigin | String | Gender at time of patient registration | Yes |
 | createdDate | Long | dsa | Timestamp of created date |
-| authorized | Array | dsa | No |
+| authorized | Array | Array of authorized information | No |
 | variables | Object | An object of patient's variables information | Yes |
 | location | Object | An object of patient's location information | Yes |
 | social | Object | An object of patient's social information | Yes |
-| dateOfDeath | Long | dsa | Timestamp of patient death date|
-| reasonOfDeath | String | dsa | Cause of death |
+| dateOfDeath | Long | Timestamp of patient death date | No |
+| reasonOfDeath | String | Cause of death | No  |
 | type | String | The type of the response return. Example: CreatePatient | No |
 
 
