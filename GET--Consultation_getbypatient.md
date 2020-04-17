@@ -78,7 +78,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```consultedDate``` | Long | Timestamp of patient consultation date **(Unix Epoch time format)** | No |
 | ```departments``` | String | Anesthesiology & Preoperative Medicine, Dental Services, Emergency Medicine, Family Medicine, etc | No |
 | ```doctorLicenseNo``` | String | HIS/EMR system generated Id | No |
-| ```fee``` | Double | Timestamp of patient death date **(Unix Epoch time format)** | No |
+| ```fee``` | Double | Fee amount | No |
 | ```orgCountry``` | String | Hospital/Clinic location (facility) | No |
 | ```orgLicenseNo``` | String | HIS/EMR system generated Id | No |
 | ```remarks``` | String | Timestamp of patient death date **(Unix Epoch time format)** | No |
