@@ -2094,11 +2094,16 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ]
 ```
 
-## Attributes
-**Patient Detail Object**
+## Attributes - Patient Details
 | Attribute | Type | Description | Co-exist |
 | --- | --- | --- | --- |
 | ```patient``` | Hash of Patient Object | Hash describes the patient information. | Yes |
+| ```icPassport``` | String or Null | Do not store IC or passport of patient | No  |
+| ```dateOfBirth``` | Long | Timestamp of patient birth date **(Unix Epoch time format)** | No |
+
+**Patient Object**
+| Attribute | Type | Description | Co-exist |
+| --- | --- | --- | --- |
 | ```patientId``` | String or Null | Blockchain hashed patient identity | Yes |
 | ```bloodCode``` | String | Blood Code of Patient | No |
 | ```bodyType``` | String | Blood type of the patient. Example: Mesomorph/endomorph/ectomorph | No |
@@ -2110,8 +2115,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```location``` | Hash of Location Object| Hash describes the patient's location information. | Yes |
 | ```social``` | Hash of Social Object| Hash describes the patient's social information. | Yes |
 | ```dateOfDeath``` | Long | Timestamp of patient death date **(Unix Epoch time format)** | No |
-| ```icPassport``` | String or Null | Do not store IC or passport of patient | No  |
-| ```dateOfBirth``` | Long | Timestamp of patient birth date **(Unix Epoch time format)** | No |
+| ```reasonOfDeath``` | String | Cause of death | No  |
 
 
 **Variables Object**
@@ -2151,7 +2155,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```incomeStatus``` | String | Income status of patient | No |
 | ```income``` | Double | Income amount | No |
 | ```insuranceType``` | String | Insurance Type/ Insurance Company | No |
-| ```religion``` | String | Religious views  | No |
+| ```religon``` | String | Religious views  | No |
 | ```employmentStatus``` | String | Current employment status  | No |
 | ```criminalBackground``` | String | Criminal record (if any) | No |
 | ```geneticHistory``` | String | Family genetic history (heart disease/cancer/diabetes)  | No |
