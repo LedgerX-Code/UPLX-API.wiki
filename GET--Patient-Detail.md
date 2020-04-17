@@ -87,6 +87,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 **Patient Detail Object**
 | Attribute | Type | Description | Co-exist |
 | --- | --- | --- | --- |
+| patient | Hash of Patient Object | Hash describes the patient information. | Yes |
 | patientId | String or Null | Patient detail identity | Yes |
 | bloodCode | String | Blood Code of Patient | No |
 | bodyType | String | Blood type of the patient. Example: Mesomorph/endomorph/ectomorph | No |
@@ -94,9 +95,9 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | genderOfOrigin | String | Gender at time of patient registration | Yes |
 | createdDate | Long | Timestamp of created date | Yes |
 | authorized | Array | Array of authorized information | No |
-| variables | Object | An object of patient's variables information | Yes |
-| location | Object | An object of patient's location information | Yes |
-| social | Object | An object of patient's social information | Yes |
+| variables | Hash of Variables Object | Hash describes the patient's variables information. | Yes |
+| location | Hash of Location Object| Hash describes the patient's location information. | Yes |
+| social | Hash of Social Object| Hash describes the patient's social information. | Yes |
 | dateOfDeath | Long | Timestamp of patient death date | No |
 | reasonOfDeath | String | Cause of death | No  |
 | type | String | The type of the response return. Example: CreatePatient | No |
