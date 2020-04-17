@@ -65,14 +65,14 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ```
 
 ## Attributes - Consultation_getbypatient
-| Attribute | Type | Description | Co-exist |
-| --- | --- | --- | --- |
+| Attribute | Type | Description |
+| --- | --- | --- | 
 | ```consultation``` | Hash of Consultation Object | Hash describes the consultation information. | Yes |
 | ```type``` | String | The type of the response return. Example: CreatePatient, Consult | No |
 
-**consultation Object**
-| Attribute | Type | Description | Co-exist |
-| --- | --- | --- | --- |
+**Consultation Object**
+| Attribute | Type | Description | 
+| --- | --- | --- | 
 | ```category``` | String | Body CheckUp, General Consultation, Follow Up | Yes |
 | ```consOutcome``` | String | Consultation outcome. Example: Unassign, Resolved, Improved,Status Quo, Worse, Pending Follow up worse change to worsening | No |
 | ```consultedDate``` | Long | Timestamp of patient consultation date **(Unix Epoch time format)** | No |
