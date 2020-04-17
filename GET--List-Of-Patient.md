@@ -2094,7 +2094,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ]
 ```
 
-## Attributes - Patient Details
+## Attributes - List Of Patient
 | Attribute | Type | Description | Co-exist |
 | --- | --- | --- | --- |
 | ```patient``` | Hash of Patient Object | Hash describes the patient information. | Yes |
