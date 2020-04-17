@@ -96,3 +96,32 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
     }
 ]
 ```
+
+## Attributes - Prescription_getbypatient
+
+**Prescription Object**
+| Attribute | Type | Description | 
+| --- | --- | --- | 
+| ```consultationId``` | String | HIS/EMR system generated Id | Yes |
+| ```patientId``` | String | Blockchain hashed patient identity | Yes |
+| ```procedureId``` | String | HIS/EMR system generated Id | Yes |
+| ```visitCode``` | String | HIS/EMR system generated visitation code | Yes |
+| ```doctorLicenseNo``` | String | Doctor Identification | Yes |
+| ```description``` | String | Description of drug (from original packaging etc) | Yes |
+| ```medicines``` | Array of Medicine Object | An array of medicine information | Yes |
+| ```id``` | String | HIS/EMR system generated Id | Yes |
+| ```facility``` | String | Location of hospital/clinic | Yes |
+
+**Medicine Object**
+| Attribute | Type | Description | 
+| --- | --- | --- | 
+| ```drugName``` | String | Name of drug | Yes |
+| ```drugType``` | String | Form of drug (liquid, tablet etc.) | Yes |
+| ```dose``` | String | Units of dosage | Yes |
+| ```route``` | String | Consumption method | Yes |
+| ```quantity``` | String | Quantity of drug (based on dose units) | Yes |
+| ```frequency``` | String | Frequency of consumption | Yes |
+| ```validityOfDrug``` | Long | Number of days  | Yes |
+| ```startedDate``` | Long | Timestamp of medicine prescribed date **(Unix Epoch time format)** | No |
+| ```endedDate``` | Long | Timestamp of medicine expiry date **(Unix Epoch time format)** | No |
+
