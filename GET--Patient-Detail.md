@@ -84,14 +84,14 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ```
 
 ## Attributes - Patient Details
-| Attribute | Type | Description | Co-exist |
-| --- | --- | --- | --- |
+| Attribute | Type | Description |
+| --- | --- | --- |
 | ```patient``` | Hash of Patient Object | Hash describes the patient information. | Yes |
 | ```type``` | String | The type of the response return. Example: CreatePatient | No |
 
 **Patient Object**
-| Attribute | Type | Description | Co-exist |
-| --- | --- | --- | --- |
+| Attribute | Type | Description |
+| --- | --- | --- |
 | ```patientId``` | String or Null | Blockchain hashed patient identity | Yes |
 | ```bloodCode``` | String | Blood Code of Patient | No |
 | ```bodyType``` | String | Blood type of the patient. Example: Mesomorph/endomorph/ectomorph | No |
@@ -107,8 +107,8 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 
 
 **Variables Object**
-| Attribute | Type | Description | Co-exist |
-| --- | --- | --- | --- |
+| Attribute | Type | Description |
+| --- | --- | --- | 
 | ```gender``` | String | Override if gender has changed | Yes |
 | ```healthCard``` | String | Health card id/number | No |
 | ```dietaryRestrictions``` | String | Food that patient avoids | No |
@@ -122,8 +122,8 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 
 
 **Location Object**
-| Attribute | Type | Description | Co-exist |
-| --- | --- | --- | --- |
+| Attribute | Type | Description |
+| --- | --- | --- |
 | ```postCode``` | String | Postal Code of patient at point of registration | Yes |
 | ```district``` | String | District of patient at point of registration | No |
 | ```nationality``` | String | Nationality at point of registration | No |
@@ -134,8 +134,8 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 
 
 **Social Object**
-| Attribute | Type | Description | Co-exist |
-| --- | --- | --- | --- |
+| Attribute | Type | Description | 
+| --- | --- | --- |
 | ```socialId``` | String | Social identifier | Yes |
 | ```maritalStatus``` | String | Marital status of patient | No |
 | ```dependency``` | String | Parents/children/kin of patient | No |
