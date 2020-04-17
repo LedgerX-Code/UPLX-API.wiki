@@ -133,7 +133,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 **Social Object**
 | Attribute | Type | Description | Co-exist |
 | --- | --- | --- | --- |
-| ```socialId``` | String | Postal Code of patient at point of registration | Yes |
+| ```socialId``` | String | Social identifier | Yes |
 | ```maritalStatus``` | String | Marital status of patient | No |
 | ```dependency``` | String | Parents/children/kin of patient | No |
 | ```ethnicity``` | String | Ethnicity of patient | No |
