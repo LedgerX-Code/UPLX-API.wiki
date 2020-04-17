@@ -102,6 +102,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```reasonOfDeath``` | String | Cause of death | No  |
 | ```type``` | String | The type of the response return. Example: CreatePatient | No |
 
+
 **Variables Object**
 | Attribute | Type | Description | Co-exist |
 | --- | --- | --- | --- |
@@ -116,6 +117,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```createdDate``` | Long | Timestamp of patient death date **(Unix Epoch time format)** | Yes |
 | ```patientId``` | String or Null | Blockchain hashed patient identity  | Yes |
 
+
 **Location Object**
 | Attribute | Type | Description | Co-exist |
 | --- | --- | --- | --- |
@@ -127,13 +129,22 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```createdDate``` | Long | Timestamp of patient death date **(Unix Epoch time format)** | Yes |
 | ```patientId``` | String or Null | Blockchain hashed patient identity  | Yes |
 
+
 **Social Object**
 | Attribute | Type | Description | Co-exist |
 | --- | --- | --- | --- |
 | ```socialId``` | String | Postal Code of patient at point of registration | Yes |
-| ```maritalStatus``` | String | District of patient at point of registration | No |
-| ```maritalStatus``` | String | District of patient at point of registration | No |
-| ```maritalStatus``` | String | District of patient at point of registration | No |
-| ```maritalStatus``` | String | District of patient at point of registration | No |
-| ```maritalStatus``` | String | District of patient at point of registration | No |
-| ```maritalStatus``` | String | District of patient at point of registration | No |
+| ```maritalStatus``` | String | Marital status of patient | No |
+| ```dependency``` | String | Parents/children/kin of patient | No |
+| ```ethnicity``` | String | Ethnicity of patient | No |
+| ```incomeStatus``` | String | Income status of patient | No |
+| ```income``` | Double | Income amount | No |
+| ```insuranceType``` | String | Insurance Type/ Insurance Company | No |
+| ```religon``` | String | Religious views  | No |
+| ```employmentStatus``` | String | Current employment status  | No |
+| ```criminalBackground``` | String | Criminal record (if any) | No |
+| ```geneticHistory``` | String | Family genetic history (heart disease/cancer/diabetes)  | No |
+| ```languageSpoken``` | String | Language(s) spoken  | No |
+| ```createdDate``` | Long | Timestamp of patient death date **(Unix Epoch time format)** | Yes |
+| ```patientId``` | String or Null | Blockchain hashed patient identity  | Yes |
+| ```educationLevel``` | String | Uneducated, PMR, SPM, Diploma | No |
