@@ -92,7 +92,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | bodyType | String | Blood type of the patient. Example: Mesomorph/endomorph/ectomorph | No |
 | allergies | String | Allergic reaction to food/medicines | No |
 | genderOfOrigin | String | Gender at time of patient registration | Yes |
-| createdDate | Long | dsa | Timestamp of created date |
+| createdDate | Long | Timestamp of created date | Yes |
 | authorized | Array | Array of authorized information | No |
 | variables | Object | An object of patient's variables information | Yes |
 | location | Object | An object of patient's location information | Yes |
