@@ -76,7 +76,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```category``` | String | Body CheckUp, General Consultation, Follow Up | Yes |
 | ```consOutcome``` | String | Consultation outcome. Example: Unassign, Resolved, Improved,Status Quo, Worse, Pending Follow up worse change to worsening | No |
 | ```consultedDate``` | Long | Timestamp of patient consultation date **(Unix Epoch time format)** | No |
-| ```departments``` | String | Anesthesiology & Preoperative Medicine, Dental Services, Emergency Medicine, Family Medicine, etc | No |
+| ```departments``` | Array or String | Department involve. Example: Anesthesiology & Preoperative Medicine, Dental Services, Emergency Medicine, Family Medicine, etc | No |
 | ```doctorLicenseNo``` | String | HIS/EMR system generated Id | No |
 | ```fee``` | Double | Fee amount | No |
 | ```orgCountry``` | String | Hospital/Clinic location (facility) | No |
