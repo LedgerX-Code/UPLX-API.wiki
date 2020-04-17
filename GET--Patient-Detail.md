@@ -90,7 +90,8 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```type``` | String | The type of the response return. Example: CreatePatient | No |
 
 **Patient Object**
-
+| Attribute | Type | Description | Co-exist |
+| --- | --- | --- | --- |
 | ```patientId``` | String or Null | Blockchain hashed patient identity | Yes |
 | ```bloodCode``` | String | Blood Code of Patient | No |
 | ```bodyType``` | String | Blood type of the patient. Example: Mesomorph/endomorph/ectomorph | No |
