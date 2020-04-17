@@ -83,11 +83,14 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ]
 ```
 
-## Attributes
-**Patient Detail Object**
+## Attributes - Patient Details
 | Attribute | Type | Description | Co-exist |
 | --- | --- | --- | --- |
 | ```patient``` | Hash of Patient Object | Hash describes the patient information. | Yes |
+| ```type``` | String | The type of the response return. Example: CreatePatient | No |
+
+**Patient Object**
+
 | ```patientId``` | String or Null | Blockchain hashed patient identity | Yes |
 | ```bloodCode``` | String | Blood Code of Patient | No |
 | ```bodyType``` | String | Blood type of the patient. Example: Mesomorph/endomorph/ectomorph | No |
@@ -100,7 +103,6 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```social``` | Hash of Social Object| Hash describes the patient's social information. | Yes |
 | ```dateOfDeath``` | Long | Timestamp of patient death date **(Unix Epoch time format)** | No |
 | ```reasonOfDeath``` | String | Cause of death | No  |
-| ```type``` | String | The type of the response return. Example: CreatePatient | No |
 
 
 **Variables Object**
