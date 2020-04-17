@@ -294,4 +294,22 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ]
 ```
 
+## Attributes - List Of Issue
+**Patient Object**
+| Attribute | Type | Description | Co-exist |
+| --- | --- | --- | --- |
+| ```beginDate``` | Long | Timestamp of Issue Begin Date **(Unix Epoch time format)** | Yes |
+| ```consultationId``` | String | HIS/EMR system generated consultation Id | No |
+| ```endDate``` | Long | Timestamp of Issue End Date **(Unix Epoch time format)** | Yes |
+| ```issueDate``` | Long | Timestamp of date this data is created **(Unix Epoch time format)** | Yes |
+| ```issueId``` | String | HIS/EMR system generated Id | Yes |
+| ```issueType``` | String | Issue Type | Yes |
+| ```occurrence``` | String | Issue Occurrence | No |
+| ```referredBy``` | String | Issue Referred By | Yes |
+| ```remarks``` | String | Issue remarks | Yes |
+| ```title``` | String | Issue Title | Yes |
+| ```visitCode``` | String | HIS/EMR system generated visitation code| No |
+| ```visitType``` | String | Type of visit. Example: Inpatient, Outpatient, Observation | No  |
+| ```id``` | String or Null | Blockchain hashed patient identity  | Yes |
+
 
