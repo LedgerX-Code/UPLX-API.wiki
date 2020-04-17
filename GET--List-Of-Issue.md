@@ -310,6 +310,6 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```title``` | String | Issue Title | Yes |
 | ```visitCode``` | String | HIS/EMR system generated visitation code| No |
 | ```visitType``` | String | Type of visit. Example: Inpatient, Outpatient, Observation | No  |
-| ```id``` | String or Null | Blockchain hashed patient identity  | Yes |
+| ```id``` | String or Null | HIS/EMR system generated Id | Yes |
 
 
