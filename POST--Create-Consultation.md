@@ -19,17 +19,17 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ```
 {
   "consultation": {
-    "doctorLicenseNo": "string111",
-    "orgLicenseNo": "string11",
-    "orgCountry": "strin111g",
-    "consultedDate": 0,
-    "category": "string111",
-    "departments": [],
-    "visitCode": "string11",
-    "visitType": "string11",
-    "remarks": "string11",
-    "consOutcome": "string11",
-    "fee": 111,
+    "doctorLicenseNo": "B123443222X3443",
+    "orgLicenseNo": "ORG0111123",
+    "orgCountry": "Malaysia",
+    "consultedDate": 1585032745,
+    "category": "General Consultation",
+    "departments": [ "Clinical" ],
+    "visitCode": "VX00001",
+    "visitType": "Out Patient",
+    "remarks": "Patient shows fever symptom",
+    "consOutcome": "Require a follow up",
+    "fee": 50,
     "id": "11111"
   },
    "ICPassport": "B123443222",
