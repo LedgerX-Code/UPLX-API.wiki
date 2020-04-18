@@ -46,7 +46,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
             }
         ],
         "id": "1_11111",
-        "facility": null
+        "facility": "UPLX-EaglesHosp"
     },
     {
         "consultationId": "11112",
@@ -69,7 +69,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
             }
         ],
         "id": "2_11111",
-        "facility": null
+        "facility": "UPLX-EaglesHosp"
     },
     {
         "consultationId": "11113",
@@ -92,7 +92,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
             }
         ],
         "id": "2_11111",
-        "facility": null
+        "facility": "UPLX-EaglesHosp"
     }
 ]
 ```
