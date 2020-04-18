@@ -50,9 +50,9 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ## Attributes - Prescription_getbypatient
 | Attribute | Type | Description | 
 | --- | --- | --- | 
-| ```prescription``` | Hash of Patient Object | Hash describes the patient information. | Yes |
-| ```ICPassport``` | String | The type of the response return. Example: CreatePatient | No |
-| ```dateOfBirth``` | String | The type of the response return. Example: CreatePatient | No |
+| ```prescription``` | Hash of Prescription Object | Hash describes the prescription information. | Yes |
+| ```ICPassport``` | String | Patient's Identity  | No |
+| ```dateOfBirth``` | Long | Timestamp of patient date of birth **(Unix Epoch time format)** | No |
 
 **Prescription Object**
 | Attribute | Type | Description | 
