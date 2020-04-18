@@ -56,5 +56,4 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```referredBy``` | String | Issue Referred By | Yes |
 | ```remarks``` | String | Issue remarks | Yes |
 | ```outCome``` | String | Unassign, Resolved, Improved, Status Quo, Worse, Pending Followup worse change to worsening | No |
-| ```id``` | String or Null | HIS/EMR system generated Id | Yes |
 
