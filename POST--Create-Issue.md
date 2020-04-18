@@ -40,6 +40,12 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ```
 
 ## Attributes - List Of Issue
+| Attribute | Type | Description |
+| --- | --- | --- |
+| ```issue``` | Hash of Issue Object | Hash describes the issue information. | Yes |
+| ```ICPassport``` | String | Patient's Identity  | No |
+| ```dateOfBirth``` | Long | Timestamp of patient date of birth **(Unix Epoch time format)** | No |
+
 **Issue Object**
 | Attribute | Type | Description |
 | --- | --- | --- |
