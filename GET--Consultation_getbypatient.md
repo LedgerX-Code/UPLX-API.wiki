@@ -77,11 +77,11 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```consOutcome``` | String | Consultation outcome. Example: Unassign, Resolved, Improved,Status Quo, Worse, Pending Follow up worse change to worsening | No |
 | ```consultedDate``` | Long | Timestamp of patient consultation date **(Unix Epoch time format)** | No |
 | ```departments``` | Array or String | Department involve. Example: Anesthesiology & Preoperative Medicine, Dental Services, Emergency Medicine, Family Medicine, etc | No |
-| ```doctorLicenseNo``` | String | HIS/EMR system generated Id | No |
+| ```doctorLicenseNo``` | String | Doctor Identification | No |
 | ```fee``` | Double | Fee amount | No |
 | ```orgCountry``` | String | Hospital/Clinic location (facility) | No |
-| ```orgLicenseNo``` | String | Doctor Identification | No |
-| ```remarks``` | String | Timestamp of patient death date **(Unix Epoch time format)** | No |
+| ```orgLicenseNo``` | String | Organization Identification | No |
+| ```remarks``` | String | Consultation comments or remarks | No |
 | ```visitCode``` | String | HIS/EMR system generated visitation code| No |
 | ```visitType``` | String | Patient visit type. Example: Inpatient, Outpatient, Observation | No |
 | ```id``` | String or Null | HIS/EMR system generated Id| No |
