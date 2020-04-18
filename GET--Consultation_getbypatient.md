@@ -27,37 +27,37 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 [
     {
         "consultation": {
-            "category": "string111",
-            "consOutcome": "string11",
-            "consultedDate": 0,
-            "departments": [],
-            "doctorLicenseNo": "string111",
-            "fee": 111,
-            "orgCountry": "strin111g",
-            "orgLicenseNo": "string11",
-            "remarks": "string11",
-            "visitCode": "string11",
-            "visitType": "string11",
+            "category": "General Consultation",
+            "consOutcome": "Require a follow up",
+            "consultedDate": 1585032745,
+            "departments": [ "Clinical" ],
+            "doctorLicenseNo": "B123443222X3443",
+            "fee": 50,
+            "orgCountry": "Malaysia",
+            "orgLicenseNo": "ORG0111123",
+            "remarks": "Patient shows fever symptom",
+            "visitCode": "VX00001",
+            "visitType": "Out Patient",
             "id": "11111",
-            "facility": null
+            "facility": "UPLX-EaglesHosp"
         },
         "type": "Consult"
     },
     {
         "consultation": {
-            "category": "string111",
-            "consOutcome": "string11",
-            "consultedDate": 0,
-            "departments": [],
-            "doctorLicenseNo": "string111",
-            "fee": 111,
-            "orgCountry": "strin111g",
-            "orgLicenseNo": "string11",
-            "remarks": "string11",
-            "visitCode": "string11",
-            "visitType": "string11",
-            "id": "11111",
-            "facility": null
+            "category": "Follow Up",
+            "consOutcome": "Patient showing positive recovery",
+            "consultedDate": 1585062745,
+            "departments": [ "Clinical" ],
+            "doctorLicenseNo": "B123443222X3443",
+            "fee": 25,
+            "orgCountry": "Malaysia",
+            "orgLicenseNo": "ORG0111123",
+            "remarks": "Patient fever symptom gone",
+            "visitCode": "VX00002",
+            "visitType": "Out Patient",
+            "id": "11112",
+            "facility": "UPLX-EaglesHosp"
         },
         "type": "Consult"
     }
