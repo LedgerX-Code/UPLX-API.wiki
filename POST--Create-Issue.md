@@ -20,19 +20,19 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ```
 {
   "issue": {
-      "issueId": "string",
-      "issueType": "string",
-      "title": "string",
-      "visitType": "string",
-      "visitCode": "string",
-      "consultationId": "string",
-      "issueDate": 0,
-      "beginDate": 0,
-      "endDate": 0,
-      "occurrence": "string",
-      "referredBy": "string",
-      "remarks": "string",
-      "outCome": "string"
+      "issueId": "21",
+      "issueType": "Surgery",
+      "title": "appendectomy",
+      "visitType": "Out Patient",
+      "visitCode": "VC00012",
+      "consultationId": "C0000123",
+      "issueDate": 1586667000,
+      "beginDate": 1586386800,
+      "endDate": 1586473200,
+      "occurrence": "First",
+      "referredBy": "",
+      "remarks": "",
+      "outCome": ""
   },
    "ICPassport": "B123443222",
   "dateOfBirth": 1585032745
