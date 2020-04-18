@@ -306,6 +306,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```issueType``` | String | Issue Type | Yes |
 | ```occurrence``` | String | Issue Occurrence | No |
 | ```referredBy``` | String | Issue Referred By | Yes |
+| ```outCome``` | String | Unassign, Resolved, Improved, Status Quo, Worse, Pending Followup worse change to worsening | Yes |
 | ```remarks``` | String | Issue remarks | Yes |
 | ```title``` | String | Issue Title | Yes |
 | ```visitCode``` | String | HIS/EMR system generated visitation code| No |
