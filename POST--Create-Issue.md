@@ -39,4 +39,22 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 }
 ```
 
+## Attributes - List Of Issue
+**Issue Object**
+| Attribute | Type | Description |
+| --- | --- | --- |
+| ```issueId``` | String | HIS/EMR system generated Id | Yes |
+| ```issueType``` | String | Issue Type | Yes |
+| ```title``` | String | Issue Title | Yes |
+| ```visitCode``` | String | HIS/EMR system generated visitation code| No |
+| ```visitType``` | String | Type of visit. Example: Inpatient, Outpatient, Observation | No  |
+| ```consultationId``` | String | HIS/EMR system generated consultation Id | No |
+| ```issueDate``` | Long | Timestamp of date this data is created **(Unix Epoch time format)** | Yes |
+| ```beginDate``` | Long | Timestamp of Issue Begin Date **(Unix Epoch time format)** | Yes |
+| ```endDate``` | Long | Timestamp of Issue End Date **(Unix Epoch time format)** | Yes |
+| ```occurrence``` | String | Issue Occurrence | No |
+| ```referredBy``` | String | Issue Referred By | Yes |
+| ```remarks``` | String | Issue remarks | Yes |
+| ```outCome``` | String | Unassign, Resolved, Improved, Status Quo, Worse, Pending Followup worse change to worsening | No |
+| ```id``` | String or Null | HIS/EMR system generated Id | Yes |
 
