@@ -76,8 +76,9 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | Attribute | Type | Description |
 | --- | --- | --- |
 | ```patient``` | Hash of Patient Object | Hash describes the patient information. | Yes |
-| ```ICPassport``` | String | The type of the response return. Example: CreatePatient | No |
-| ```dateOfBirth``` | String | The type of the response return. Example: CreatePatient | No |
+| ```ICPassport``` | String | Patient's Identity  | No |
+| ```dateOfBirth``` | Long | Timestamp of patient date of birth **(Unix Epoch time format)** | No |
+
 
 
 **Patient Object**
