@@ -36,22 +36,6 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
         "id": null
     },
     {
-        "beginDate": 0,
-        "consultationId": "string",
-        "endDate": 0,
-        "issueDate": 0,
-        "issueId": "string",
-        "issueType": "string",
-        "occurrence": "string",
-        "outCome": "string",
-        "referredBy": "string",
-        "remarks": "string",
-        "title": "string",
-        "visitCode": "string",
-        "visitType": "string",
-        "id": null
-    },
-    {
         "beginDate": 1586732400,
         "consultationId": "0",
         "endDate": 0,
@@ -164,22 +148,6 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
         "id": null
     },
     {
-        "beginDate": 0,
-        "consultationId": "string",
-        "endDate": 0,
-        "issueDate": 0,
-        "issueId": "string",
-        "issueType": "string",
-        "occurrence": "string",
-        "outCome": "string",
-        "referredBy": "string",
-        "remarks": "string",
-        "title": "string",
-        "visitCode": "string",
-        "visitType": "string",
-        "id": null
-    },
-    {
         "beginDate": 1585004400,
         "consultationId": "0",
         "endDate": 1586642400,
@@ -275,22 +243,6 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
         "visitType": "",
         "id": null
     },
-    {
-        "beginDate": 0,
-        "consultationId": "string",
-        "endDate": 0,
-        "issueDate": 0,
-        "issueId": "string",
-        "issueType": "string",
-        "occurrence": "string",
-        "outCome": "string",
-        "referredBy": "string",
-        "remarks": "string",
-        "title": "string",
-        "visitCode": "string",
-        "visitType": "string",
-        "id": null
-    }
 ]
 ```
 
