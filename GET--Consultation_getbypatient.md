@@ -1,15 +1,16 @@
 ## HTTP Request
-```
-HTTP Request: 
-http://demoapi.uplx.io/api/consultation/getbypatient?icPassport=Param1&dob=Param2
+
+HTTP Request: <br>
+DEMO: ```http://demoapi.uplx.io/api/consultation/getbypatient?icPassport=Param1&dob=Param2``` <br>
+LIVE: ```http://liveapi.uplx.io/api/consultation/getbypatient?icPassport=Param1&dob=Param2``` <br>
 
 PARAMS
 Param1: icPassport (Patient's IC or passport)
 Param2: dob (Patient's date of birth)
 
-Example: 
-http://demoapi.uplx.io/api/consultation/getbypatient?icPassport=B123443222&dob=1585032745
-```
+Example:  <br>
+```http://demoapi.uplx.io/api/consultation/getbypatient?icPassport=B123443222&dob=1585032745```
+
 
 ## Headers - Authorization
 ```
