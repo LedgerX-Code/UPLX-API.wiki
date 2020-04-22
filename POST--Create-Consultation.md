@@ -1,8 +1,9 @@
 ## HTTP Request
-```
-HTTP Request: 
-http://demoapi.uplx.io/api/consultation/create
-```
+
+HTTP Request: <br>
+DEMO: ```http://demoapi.uplx.io/api/consultation/create``` <br>
+LIVE: ```http://liveapi.uplx.io/api/consultation/create```
+
 
 ## Headers - Authorization
 ```
