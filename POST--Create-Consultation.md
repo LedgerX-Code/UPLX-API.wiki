@@ -22,7 +22,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
   "consultation": {
     "doctorLicenseNo": "B123443222X3443",
     "orgLicenseNo": "ORG0111123",
-    "orgCountry": "Malaysia",
+    "orgCountry": "Hospital Kelana Jaya",
     "consultedDate": 1585032745,
     "category": "General Consultation",
     "departments": [ "Clinical" ],
