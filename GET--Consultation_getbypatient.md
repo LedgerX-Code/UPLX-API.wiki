@@ -4,8 +4,8 @@ HTTP Request: <br>
 DEMO: ```http://demoapi.uplx.io/api/consultation/getbypatient?icPassport=Param1&dob=Param2``` <br>
 LIVE: ```http://liveapi.uplx.io/api/consultation/getbypatient?icPassport=Param1&dob=Param2``` <br>
 
-PARAMS
-Param1: icPassport (Patient's IC or passport)
+PARAMS <br>
+Param1: icPassport (Patient's IC or passport) <br>
 Param2: dob (Patient's date of birth)
 
 Example:  <br>
