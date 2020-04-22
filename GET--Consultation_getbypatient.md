@@ -6,7 +6,7 @@ LIVE: ```http://liveapi.uplx.io/api/consultation/getbypatient?icPassport=Param1&
 
 PARAMS <br>
 Param1: icPassport (Patient's IC or passport) <br>
-Param2: dob (Patient's date of birth)
+Param2: dob (Patient's date of birth in Unix epoch format)
 
 Example:  <br>
 ```http://demoapi.uplx.io/api/consultation/getbypatient?icPassport=B123443222&dob=1585032745```
