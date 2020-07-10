@@ -52,7 +52,7 @@ $vitalData =  array(
 | Attribute | Type | Description |
 | --- | --- | --- |
 | ```triageId``` | String or Null | Blockchain hashed patient identity | Yes |
-| ```department``` | String | Blood Code of Patient | No |
+| ```department``` | String | Department involve. Example: Anesthesiology & Preoperative Medicine, Dental Services, Emergency Medicine, Family Medicine, etc| No |
 | ```visitType``` | String | Blood Code of Patient | No |
 | ```visitCode``` | String | Blood Code of Patient | No |
 | ```consultationId``` | String | Blood Code of Patient | No |
