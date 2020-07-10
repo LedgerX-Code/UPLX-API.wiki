@@ -53,16 +53,17 @@ $vitalData =  array(
 | --- | --- | --- |
 | ```triageId``` | String or Null | Blockchain hashed patient identity | Yes |
 | ```department``` | String | Department involve. Example: Anesthesiology & Preoperative Medicine, Dental Services, Emergency Medicine, Family Medicine, etc| No |
-| ```visitType``` | String | Blood Code of Patient | No |
-| ```visitCode``` | String | Blood Code of Patient | No |
-| ```consultationId``` | String | Blood Code of Patient | No |
+| ```visitType``` | String |Patient visit type. Example: Inpatient, Outpatient, Observation | No |
+| ```visitCode``` | String | HIS/EMR system generated visitation code
+ | No |
+| ```consultationId``` | String | HIS/EMR system generated consultation Id | No |
 | ```nurseId``` | String | Blood Code of Patient | No |
-| ```doctorLicenseNo``` | String | Blood Code of Patient | No |
-| ```triageDate``` | String | Blood Code of Patient | No |
-| ```temperature``` | String | Blood Code of Patient | No |
-| ```respiroty``` | String | Blood Code of Patient | No |
-| ```heartRate``` | String | Blood Code of Patient | No |
-| ```bloodPressure``` | String | Blood Code of Patient | No |
-| ```oxygen``` | String | Blood Code of Patient | No |
-| ```height``` | String | Blood Code of Patient | No |
-| ```weight``` | String | Blood Code of Patient | No |
+| ```doctorLicenseNo``` | String | Doctor lisence number | No |
+| ```triageDate``` | String | Timestamp of date this data is created (Unix Epoch time format) | No |
+| ```temperature``` | String | Temperature of Patient | No |
+| ```respiroty``` | String | Patient respitory rate | No |
+| ```heartRate``` | String | Patient heart rate | No |
+| ```bloodPressure``` | String |Patient blood pressure | No |
+| ```oxygen``` | String | Oxygen level of the patient | No |
+| ```height``` | String | Patient height | No |
+| ```weight``` | String | Patient weight | No |
