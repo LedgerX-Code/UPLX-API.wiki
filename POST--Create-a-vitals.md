@@ -17,5 +17,33 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 
 ## Body - JSON
 ```
-
+$vitalData =  array(
+                "icPassport"        => $patient_data['pubpid'],
+                "dateOfBirth"        => $dob->getTimestamp(),
+                "triage"         => array(
+                    "triageId"         => $vitalRes['id'],
+                    "department"        => $departmentString,
+                    "visitType"         => $visitCate['pc_catname'],
+                    "visitCode"         => $visit['id'],
+                    "consultationId"    => $visit['id'],
+                    "nurseId"           => '',
+                    "doctorLicenseNo"   => '',
+                    "triageDate"        => empty($vitalRes['date']) ? 0 : (new DateTime($vitalRes['date'], new DateTimeZone('UTC')))->getTimestamp(),
+                    "temperature"       => $temperatureData,
+                    "respiroty"         => $respirotyData,
+                    "heartRate"         => $heartRateData,
+                    "bloodPressure"     => $bloodPressureData,
+                    "oxygen"            => $oxygenData,
+                    "sugarLevel"        => '',
+                    "height"            => $heightData,
+                    "weight"            => $weightData
+                )
+            );
 ```
+
+## Attributes - Triage Details
+| Attribute | Type | Description |
+| --- | --- | --- |
+| ```triage``` | Hash of Triage Object | Hash describes the patient triage information. | Yes |
+| ```ICPassport``` | String | Patient's Identity  | No |
+| ```dateOfBirth``` | Long | Timestamp of patient date of birth **(Unix Epoch time format)** | No |
