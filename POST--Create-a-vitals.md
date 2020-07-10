@@ -47,3 +47,10 @@ $vitalData =  array(
 | ```triage``` | Hash of Triage Object | Hash describes the patient triage information. | Yes |
 | ```ICPassport``` | String | Patient's Identity  | No |
 | ```dateOfBirth``` | Long | Timestamp of patient date of birth **(Unix Epoch time format)** | No |
+
+**TriageObject**
+| Attribute | Type | Description |
+| --- | --- | --- |
+| ```triageId``` | String or Null | Blockchain hashed patient identity | Yes |
+| ```department``` | String | Blood Code of Patient | No |
+| ```department``` | String | Blood Code of Patient | No |
