@@ -54,8 +54,7 @@ $vitalData =  array(
 | ```triageId``` | String or Null | Blockchain hashed patient identity | Yes |
 | ```department``` | String | Department involve. Example: Anesthesiology & Preoperative Medicine, Dental Services, Emergency Medicine, Family Medicine, etc| No |
 | ```visitType``` | String |Patient visit type. Example: Inpatient, Outpatient, Observation | No |
-| ```visitCode``` | String | HIS/EMR system generated visitation code
- | No |
+| ```visitCode``` | String | HIS/EMR system generated visitation code | No |
 | ```consultationId``` | String | HIS/EMR system generated consultation Id | No |
 | ```nurseId``` | String | Blood Code of Patient | No |
 | ```doctorLicenseNo``` | String | Doctor lisence number | No |
