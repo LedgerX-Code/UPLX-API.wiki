@@ -53,4 +53,16 @@ $vitalData =  array(
 | --- | --- | --- |
 | ```triageId``` | String or Null | Blockchain hashed patient identity | Yes |
 | ```department``` | String | Blood Code of Patient | No |
-| ```department``` | String | Blood Code of Patient | No |
+| ```visitType``` | String | Blood Code of Patient | No |
+| ```visitCode``` | String | Blood Code of Patient | No |
+| ```consultationId``` | String | Blood Code of Patient | No |
+| ```nurseId``` | String | Blood Code of Patient | No |
+| ```doctorLicenseNo``` | String | Blood Code of Patient | No |
+| ```triageDate``` | String | Blood Code of Patient | No |
+| ```temperature``` | String | Blood Code of Patient | No |
+| ```respiroty``` | String | Blood Code of Patient | No |
+| ```heartRate``` | String | Blood Code of Patient | No |
+| ```bloodPressure``` | String | Blood Code of Patient | No |
+| ```oxygen``` | String | Blood Code of Patient | No |
+| ```height``` | String | Blood Code of Patient | No |
+| ```weight``` | String | Blood Code of Patient | No |
