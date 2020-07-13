@@ -75,9 +75,12 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ## Attributes - Patient Details
 | Attribute | Type | Description |
 | --- | --- | --- |
-| ```patient``` | Hash of Patient Object | Hash describes the patient information. | Yes |
 | ```ICPassport``` | String | Patient's Identity  | No |
 | ```dateOfBirth``` | Long | Timestamp of patient date of birth **(Unix Epoch time format)** | No |
+| ```patient``` | Hash of Patient Object | Hash describes the patient information. | Yes |
+| ```variables``` | Hash of Variables Object | Hash describes the patient's variables information. | Yes |
+| ```location``` | Hash of Location Object| Hash describes the patient's location information. | Yes |
+| ```social``` | Hash of Social Object| Hash describes the patient's social information. | Yes |
 
 
 
@@ -92,9 +95,6 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```genderOfOrigin``` | String | Gender at time of patient registration | Yes |
 | ```createdDate``` | Long | Timestamp of created date **(Unix Epoch time format)** | Yes |
 | ```authorized``` | Array | Array of authorized information | No |
-| ```variables``` | Hash of Variables Object | Hash describes the patient's variables information. | Yes |
-| ```location``` | Hash of Location Object| Hash describes the patient's location information. | Yes |
-| ```social``` | Hash of Social Object| Hash describes the patient's social information. | Yes |
 | ```dateOfDeath``` | Long | Timestamp of patient death date **(Unix Epoch time format)** | No |
 | ```reasonOfDeath``` | String | Cause of death | No  |
 
