@@ -111,10 +111,10 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```nurseId``` | String | Blood Code of Patient | No |
 | ```doctorLicenseNo``` | String | Doctor lisence number | No |
 | ```triageDate``` | String | Timestamp of date this data is created (Unix Epoch time format) | No |
-| ```temperature``` | String | Temperature of Patient | No |
-| ```respiroty``` | String | Patient respitory rate | No |
-| ```heartRate``` | String | Patient heart rate | No |
-| ```bloodPressure``` | String |Patient blood pressure | No |
-| ```oxygen``` | String | Oxygen level of the patient | No |
-| ```height``` | String | Patient height | No |
-| ```weight``` | String | Patient weight | No |
+| ```temperature``` | Array of String | Temperature of Patient | No |
+| ```respiroty``` | Array of String | Patient respitory rate | No |
+| ```heartRate``` | Array of String | Patient heart rate | No |
+| ```bloodPressure``` | Array of String |Patient blood pressure | No |
+| ```oxygen``` | Array of String | Oxygen level of the patient | No |
+| ```height``` | Array of String | Patient height | No |
+| ```weight``` | Array of String | Patient weight | No |
