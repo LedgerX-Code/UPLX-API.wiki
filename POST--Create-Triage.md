@@ -100,7 +100,7 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```ICPassport``` | String | Patient's Identity  | No |
 | ```dateOfBirth``` | Long | Timestamp of patient date of birth **(Unix Epoch time format)** | No |
 
-**TriageObject**
+**Triage Object**
 | Attribute | Type | Description |
 | --- | --- | --- |
 | ```triageId``` | String or Null | Blockchain hashed patient identity | Yes |
