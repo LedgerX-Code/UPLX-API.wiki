@@ -50,15 +50,15 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 **Test Object**
 | Attribute | Type | Description | 
 | --- | --- | --- | 
-| ```TestKit``` | String | Doctor Identification | Yes |
-| ```TestType``` | String | Organization Identification | Yes |
-| ```Employer``` | String | Hospital/Clinic location (facility) | Yes |
-| ```LabId``` | String | Hospital/Clinic location (facility) | Yes |
-| ```LabStaff``` | String | Hospital/Clinic location (facility) | Yes |
-| ```Location``` | String | Hospital/Clinic location (facility) | Yes |
-| ```TestedDate``` | String | Hospital/Clinic location (facility) | Yes |
-| ```ReturnedDate``` | String | Hospital/Clinic location (facility) | Yes |
-| ```TestResult``` | String | Hospital/Clinic location (facility) | Yes |
+| ```TestKit``` | String | Test kit name | Yes |
+| ```TestType``` | String | Type of medical tests | Yes |
+| ```Employer``` | String | Employer name/details | Yes |
+| ```LabId``` | String | HIS/EMR system generated Id (Lab id) | Yes |
+| ```LabStaff``` | String | HIS/EMR system generated Id | Yes |
+| ```Location``` | String | Location of the test being made  | Yes |
+| ```TestedDate``` | String | Date and time of test prescription | Yes |
+| ```ReturnedDate``` | String | Return date | Yes |
+| ```TestResult``` | String | Test Result | Yes |
 | ```Comment``` | String | Hospital/Clinic location (facility) | Yes |
 | ```Photo``` | String | Hospital/Clinic location (facility) | Yes |
 | ```File``` | String | Hospital/Clinic location (facility) | Yes |
