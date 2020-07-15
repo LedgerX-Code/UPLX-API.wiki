@@ -17,28 +17,80 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 
 ## Body - JSON
 ```
-$vitalData =  array(
-                "icPassport"        => $patient_data['pubpid'],
-                "dateOfBirth"        => $dob->getTimestamp(),
-                "triage"         => array(
-                    "triageId"         => $vitalRes['id'],
-                    "department"        => $departmentString,
-                    "visitType"         => $visitCate['pc_catname'],
-                    "visitCode"         => $visit['id'],
-                    "consultationId"    => $visit['id'],
-                    "nurseId"           => '',
-                    "doctorLicenseNo"   => '',
-                    "triageDate"        => empty($vitalRes['date']) ? 0 : (new DateTime($vitalRes['date'], new DateTimeZone('UTC')))->getTimestamp(),
-                    "temperature"       => $temperatureData,
-                    "respiroty"         => $respirotyData,
-                    "heartRate"         => $heartRateData,
-                    "bloodPressure"     => $bloodPressureData,
-                    "oxygen"            => $oxygenData,
-                    "sugarLevel"        => '',
-                    "height"            => $heightData,
-                    "weight"            => $weightData
-                )
-            );
+{
+  "Triage": {
+    "TriageId": "string",
+    "Department": "string",
+    "PatientId": "string",
+    "VisitType": "string",
+    "VisitCode": "string",
+    "ConsultationId": "string",
+    "NurseId": "string",
+    "DoctorLicenseNo": "string",
+    "TriageDate": 0,
+    "Temperature": [
+      {
+        "Unit": "string",
+        "Value": 0,
+        "Type": "string"
+      }
+    ],
+    "Respiroty": [
+      {
+        "Unit": "string",
+        "Value": 0,
+        "Type": "string"
+      }
+    ],
+    "HeartRate": [
+      {
+        "Unit": "string",
+        "Value": 0,
+        "Type": "string"
+      }
+    ],
+    "BloodPressure": [
+      {
+        "Unit": "string",
+        "Value": 0,
+        "Type": "string"
+      }
+    ],
+    "Oxygen": [
+      {
+        "Unit": "string",
+        "Value": 0,
+        "Type": "string"
+      }
+    ],
+    "SugarLevel": [
+      {
+        "Unit": "string",
+        "Value": 0,
+        "Type": "string"
+      }
+    ],
+    "Height": [
+      {
+        "Unit": "string",
+        "Value": 0,
+        "Type": "string"
+      }
+    ],
+    "Weight": [
+      {
+        "Unit": "string",
+        "Value": 0,
+        "Type": "string"
+      }
+    ],
+    "Remarks": "string",
+    "Fee": "string",
+    "Id": "string"
+  },
+  "IcPassport": "string",
+  "DateOfBirth": 0
+}
 ```
 
 ## Attributes - Triage Details
