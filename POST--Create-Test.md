@@ -39,3 +39,29 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
   "DateOfBirth": 0
 }
 ```
+
+## Attributes - Create Consultation
+| Attribute | Type | Description |
+| --- | --- | --- | 
+| ```test``` | Hash of TestObject | Hash describes the test information. | Yes |
+| ```ICPassport``` | String | Patient's Identity  | No |
+| ```dateOfBirth``` | Long | Timestamp of patient date of birth **(Unix Epoch time format)** | No |
+
+**Consultation Object**
+| Attribute | Type | Description | 
+| --- | --- | --- | 
+| ```TestKit``` | String | Doctor Identification | Yes |
+| ```TestType``` | String | Organization Identification | Yes |
+| ```Employer``` | String | Hospital/Clinic location (facility) | Yes |
+| ```LabId``` | String | Hospital/Clinic location (facility) | Yes |
+| ```LabStaff``` | String | Hospital/Clinic location (facility) | Yes |
+| ```Location``` | String | Hospital/Clinic location (facility) | Yes |
+| ```TestedDate``` | String | Hospital/Clinic location (facility) | Yes |
+| ```ReturnedDate``` | String | Hospital/Clinic location (facility) | Yes |
+| ```TestResult``` | String | Hospital/Clinic location (facility) | Yes |
+| ```Comment``` | String | Hospital/Clinic location (facility) | Yes |
+| ```Photo``` | String | Hospital/Clinic location (facility) | Yes |
+| ```File``` | String | Hospital/Clinic location (facility) | Yes |
+| ```Fee``` | String | Hospital/Clinic location (facility) | Yes |
+| ```Facility``` | String | Hospital/Clinic location (facility) | Yes |
+
