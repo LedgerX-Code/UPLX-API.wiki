@@ -41,6 +41,33 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 }
 ```
 
+## Attributes - Procedure Details
+| Attribute | Type | Description |
+| --- | --- | --- |
+| ```procudeure``` | Hash of ProcedureObject | Hash describes the patient procedure information. | Yes |
+| ```ICPassport``` | String | Patient's Identity  | No |
+| ```dateOfBirth``` | Long | Timestamp of patient date of birth **(Unix Epoch time format)** | No |
+
+**Procedure Object**
+| Attribute | Type | Description |
+| --- | --- | --- |
+| ```ProcedureId``` | String | Blockchain hashed patient identity | Yes |
+| ```PrescriptionId``` | String | Blockchain hashed patient identity | Yes |
+| ```PatientId``` | String | Blockchain hashed patient identity | Yes |
+| ```ConsultationId``` | String | Blockchain hashed patient identity | Yes |
+| ```ProcedureOrder``` | String | Blockchain hashed patient identity | Yes |
+| ```ProcedureName``` | String | Blockchain hashed patient identity | Yes |
+| ```Facility``` | String | Blockchain hashed patient identity | Yes |
+| ```VisitType``` | String | Blockchain hashed patient identity | Yes |
+| ```VisitCode``` | String | Blockchain hashed patient identity | Yes |
+| ```StartedDate``` | String | Blockchain hashed patient identity | Yes |
+| ```EndedDate``` | String | Blockchain hashed patient identity | Yes |
+| ```TreatmentDate``` | String | Blockchain hashed patient identity | Yes |
+| ```PatientStage``` | String | Blockchain hashed patient identity | Yes |
+| ```ProcedureState``` | String | Blockchain hashed patient identity | Yes |
+
+
+
 
 
 
