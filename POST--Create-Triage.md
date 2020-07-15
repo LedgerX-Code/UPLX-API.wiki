@@ -116,5 +116,9 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```heartRate``` | Array of String | Patient heart rate | No |
 | ```bloodPressure``` | Array of String |Patient blood pressure | No |
 | ```oxygen``` | Array of String | Oxygen level of the patient | No |
+| ```SugarLevel``` | Array of String | Sugar level of the patient | No |
 | ```height``` | Array of String | Patient height | No |
 | ```weight``` | Array of String | Patient weight | No |
+| ```Remarks``` |String | Triage comments or remarks | No |
+| ```Fee``` | String | Fee amount | No |
+| ```Id``` |  String | HIS/EMR system generated Id| No |
