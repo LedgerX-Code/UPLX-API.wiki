@@ -43,11 +43,11 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 ## Attributes - Create Consultation
 | Attribute | Type | Description |
 | --- | --- | --- | 
-| ```test``` | Hash of TestObject | Hash describes the test information. | Yes |
+| ```test``` | Hash of Test Object | Hash describes the test information. | Yes |
 | ```ICPassport``` | String | Patient's Identity  | No |
 | ```dateOfBirth``` | Long | Timestamp of patient date of birth **(Unix Epoch time format)** | No |
 
-**Consultation Object**
+**Test Object**
 | Attribute | Type | Description | 
 | --- | --- | --- | 
 | ```TestKit``` | String | Doctor Identification | Yes |
