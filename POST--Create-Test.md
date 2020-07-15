@@ -59,9 +59,9 @@ Bearer 9e411c75-e1f0-4b41-9362-e596a36ec587
 | ```TestedDate``` | String | Date and time of test prescription | Yes |
 | ```ReturnedDate``` | String | Return date | Yes |
 | ```TestResult``` | String | Test Result | Yes |
-| ```Comment``` | String | Hospital/Clinic location (facility) | Yes |
-| ```Photo``` | String | Hospital/Clinic location (facility) | Yes |
-| ```File``` | String | Hospital/Clinic location (facility) | Yes |
-| ```Fee``` | String | Hospital/Clinic location (facility) | Yes |
+| ```Comment``` | String |Lab staff / doctor comments| Yes |
+| ```Photo``` | String | Image location | Yes |
+| ```File``` | String | File location | Yes |
+| ```Fee``` | String | Fee for the test | Yes |
 | ```Facility``` | String | Hospital/Clinic location (facility) | Yes |
 
